@@ -1,0 +1,202 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header ul {
+    display: none;
+    list-style: none;
+    justify-content: center;
+    font-family: sans-serif;
+    gap: 1rem;
+    color: gray;
+}
+header button {
+    background-color: rgb(16, 125, 16);
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: none;
+    display: none;
+}
+.hero-page {
+    display: flex;
+    background-color: rgb(243, 243, 243);
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.hero-page  h1{
+    font-family: sans-serif;
+    font-weight:lighter;
+    font-size: 50px;
+    max-width: 400px;
+    width: 100%;
+    
+}
+.hero-page p{
+    max-width: 500px;
+    font-family: sans-serif;
+    color: gray;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    
+    align-items: center;
+}
+.bg-image {
+    background-image: url(design/images/bg-intro-desktop.svg);background-position: top;background-size: 700px;background-repeat: no-repeat;
+}
+.hero-page button {
+    background-color: rgb(16, 125, 16);
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: none;
+}
+.sec-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+}
+.sec-page h2{
+    font-family: sans-serif;
+    font-weight: lighter;
+    font-size: 30px;
+}
+.sec-page .why-shoose p{
+    font-family: sans-serif;
+    font-size: large;
+    color: gray;
+    max-width: 600px;
+    width: 100%;
+}
+.box {
+    font-family: sans-serif;
+}
+.box h3 {
+    font-weight: lighter;
+    font-size: 30px;
+}
+.box p {
+    color: gray;
+    letter-spacing: ;
+    max-width: 300px;
+    width: 100%;
+}
+.articles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    overflow: hidden;
+}
+.article-section {
+    background-color: rgb(228, 255, 246);
+}
+.article-section h3 {
+        font-family: sans-serif;
+    font-size: 35px;
+    text-align: start;
+    font-weight: lighter;
+}
+.article {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    width: 100%;
+    overflow: hidden;
+}
+.article h3 {
+    font-family: sans-serif;
+    font-size: 35px;
+    font-weight: lighter;
+}
+.article-info {
+    padding: 1rem;
+    font-family: sans-serif;
+    background-color: white;
+}
+.article-info h4 {
+    font-weight: medium;
+    font-family: sans-serif;
+
+}
+footer {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-evenly;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgb(0, 0, 48);
+}
+.other-footer {
+    display: none;
+}
+footer button {
+       background-color: rgb(16, 125, 16);
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: none;
+}
+ul {
+    list-style: none;
+    font-family: sans-serif;
+    color: rgb(184, 184, 184);
+}
+@media screen and (min-width:768px) {
+    header ul {
+        display: flex;
+    }
+    header button  {
+        display: block;
+    }
+    .hamburger{ 
+        display: none;
+    }
+    .hero-page {
+        flex-direction: row;
+        align-items: center;
+    }
+    .bg-image {
+        background-image: url(design/images/bg-intro-mobile.svg);
+    }
+    .sec-page {
+        padding-left: 11rem;
+        justify-content: flex-start;
+        align-items: start;
+    }
+    .banking-features {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .articles {
+        flex-direction: row;
+    }
+    .article-section h3 {
+        padding-left: 14rem;
+    }
+    .other-footer {
+        display: block;
+    }
+    footer {
+        flex-direction: row;
+    }
+}
+button:hover {
+    background-color: greenyellow;
+}
